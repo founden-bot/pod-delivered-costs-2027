@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this print-on-demand delivered cost or marketplace margin dataset, please cite it as below."
+title: "2027 Global Print-on-Demand Delivered Costs & Etsy/Shopify/TikTok Shop Margin Benchmark"
+version: "2027.1"
+date-released: "2026-12-08"
+doi: "10.5281/zenodo.24989191"
+url: "https://bestprintondemand.co/tools/sku-compare"
+repository-code: "https://github.com/founden-bot/pod-delivered-costs-2027"
+license: "CC-BY-4.0"
+authors:
+  - name: "BestPrintOnDemand"
+    website: "https://bestprintondemand.co"
+keywords:
+  - print-on-demand
+  - ecommerce
+  - shopify
+  - etsy
+  - tiktok-shop
+  - mcp-server
+  - pricing-benchmark
