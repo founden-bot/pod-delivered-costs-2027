@@ -33,3 +33,10 @@ curl "https://bestprintondemand.co/api/v1/sku-margin?sku=unisex-tee&region=UK&ch
 ```
 
 Or connect any MCP client (Claude, ChatGPT, Cursor, Windsurf) to `https://bestprintondemand.co/api/mcp` and call `compare_pod_sku_margin`.
+
+## 2027 Etsy vs Shopify vs TikTok Shop Fee & Net-Profit Benchmark (22 Blanks)
+
+- [guides/2027-etsy-vs-shopify-vs-tiktok-shop-pod-margins.md](guides/2027-etsy-vs-shopify-vs-tiktok-shop-pod-margins.md) (Full Markdown guide comparing Etsy Standard, Etsy 15% Offsite Ads, Shopify Basic, TikTok Shop 6%, and Sellfy 0% fee)
+- [data/2027-etsy-shopify-tiktok-pod-margins.csv](data/2027-etsy-shopify-tiktok-pod-margins.csv) (22 blanks with break-even ROAS & Shopify vs Etsy monthly break-even volume)
+- [data/2027-etsy-shopify-tiktok-pod-margins.json](data/2027-etsy-shopify-tiktok-pod-margins.json) (Structured JSON, CC BY 4.0)
+- **39 Q1 2027 Micro-Niche POD Launch Blueprints:** https://bestprintondemand.co/blueprints
