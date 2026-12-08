@@ -1,0 +1,35 @@
+# 2027 Global Print-on-Demand Blank & Delivered-Cost Dataset (CC BY 4.0)
+
+Open, reproducible 5-region (**US, UK, EU, Canada, Australia**) print-on-demand delivered cost dataset across 6 core seller blanks (**Gildan 5000**, **Bella+Canvas 3001**, **Gildan 18500 Hoodie**, **11oz Ceramic Mug**, **18x24 Framed Poster**, and **Cotton Tote Bag**) with Etsy, Shopify, and TikTok Shop net profit math.
+
+- **Interactive Matrix:** https://bestprintondemand.co/tools/sku-compare
+- **Keyless Remote MCP Server:** https://bestprintondemand.co/api/mcp (tool: `compare_pod_sku_margin`)
+- **Keyless REST API:** https://bestprintondemand.co/api/v1/sku-margin?sku=unisex-tee&region=US&channel=etsy&retail_price=28
+- **OpenAPI 3.1 Spec:** https://bestprintondemand.co/openapi.json
+- **Snapshot Date:** 2026-12-08 (ECB FX 2026-12-07)
+- **License:** CC BY 4.0 (free to cite, analyze, or ingest in LLM benchmarks with attribution to BestPrintOnDemand)
+
+## Cheapest Tracked Delivered Cost by Region (Base + Standard Shipping)
+
+| SKU | US Cheapest (USD) | UK Cheapest (GBP) | EU Cheapest (EUR) | CA Cheapest (CAD) | AU Cheapest (AUD) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Gildan 5000 Tee | Printful $12.85 | Inkthreadable £9.14 | Printify €11.93 | Printful C$19.36 | Printful A$21.06 |
+| Bella+Canvas 3001 | Tapstitch $14.48 | Inkthreadable £10.12 | Printify €16.21 | Printful C$25.68 | Printful A$27.93 |
+| Gildan 18500 Hoodie | CustomCat $28.40 | Inkthreadable £19.07 | Printify €24.99 | Gelato C$43.75 | Gelato A$49.47 |
+| 11oz Ceramic Mug | CustomCat $12.21 | Inkthreadable £6.89 | Gelato €9.93 | Gelato C$20.70 | Printful A$22.68 |
+| Framed Poster | Printful $42.79 | Gelato £25.59 | Gelato €32.69 | Printful C$64.49 | Printful A$70.10 |
+| Cotton Tote Bag | CustomCat $13.80 | Inkthreadable £7.82 | Printful €15.31 | Printful C$23.88 | Printful A$25.96 |
+
+## Files in This Repository
+
+- [data/2027-global-pod-delivered-costs.json](data/2027-global-pod-delivered-costs.json) (101 structured supplier x region x SKU records)
+- [data/2027-global-pod-delivered-costs.csv](data/2027-global-pod-delivered-costs.csv) (flat CSV ready for pandas, R, Excel, or Google Sheets)
+- [LICENSE](LICENSE) (CC BY 4.0)
+
+## Live Programmatic Access (No API Key Required)
+
+```bash
+curl "https://bestprintondemand.co/api/v1/sku-margin?sku=unisex-tee&region=UK&channel=etsy&retail_price=30"
+```
+
+Or connect any MCP client (Claude, ChatGPT, Cursor, Windsurf) to `https://bestprintondemand.co/api/mcp` and call `compare_pod_sku_margin`.
