@@ -47,3 +47,11 @@ Or connect any MCP client (Claude, ChatGPT, Cursor, Windsurf) to `https://bestpr
 - **Official MCP Registry (v1.3.0):** [co.bestprintondemand/print-on-demand-costs](https://registry.modelcontextprotocol.io/v0/servers?search=co.bestprintondemand/print-on-demand-costs)
 - **Hugging Face Multi-Config Dataset Viewer:** [bestprintondemand/print-on-demand-costs](https://huggingface.co/datasets/bestprintondemand/print-on-demand-costs)
 - **Kaggle Benchmark Mirror:** [robinvale/print-on-demand-supplier-costs-us](https://www.kaggle.com/datasets/robinvale/print-on-demand-supplier-costs-us)
+## 2027 Live POD Product-Margin Hubs & Verified Seller Offers
+
+Explore the live interactive margin tables, 5-channel fee stress tests (Etsy, Etsy 15% Offsite Ads, Shopify, TikTok Shop, Sellfy), and active verified sample/trial offers powered by this dataset:
+
+- **All 15 2027 POD Product-Margin Hubs:** https://bestprintondemand.co/margins
+- **2027 Verified Promo Codes & Free-Trial Hub (22 active offers):** https://bestprintondemand.co/codes
+- **Core Product Hubs:** [Hoodies](https://bestprintondemand.co/margins/hoodies-2027) | [Bella+Canvas 3001](https://bestprintondemand.co/margins/bella-canvas-3001-2027) | [Canvas & Wall Art](https://bestprintondemand.co/margins/canvas-wall-art-2027) | [Phone Cases](https://bestprintondemand.co/margins/phone-cases-2027) | [Ceramic Mugs](https://bestprintondemand.co/margins/ceramic-mugs-2027) | [Tote Bags](https://bestprintondemand.co/margins/tote-bags-2027) | [Embroidery](https://bestprintondemand.co/margins/embroidery-2027) | [All-Over Print](https://bestprintondemand.co/margins/all-over-print-2027) | [Pet Products](https://bestprintondemand.co/margins/pet-products-2027)
+- **Regional & Channel Hubs:** [Etsy US](https://bestprintondemand.co/margins/etsy-us-delivered-margins-2027) | [Etsy UK (GBP)](https://bestprintondemand.co/margins/etsy-uk-delivered-margins-2027) | [Etsy EU (EUR)](https://bestprintondemand.co/margins/etsy-eu-delivered-margins-2027) | [Etsy Germany (DE)](https://bestprintondemand.co/margins/etsy-germany-delivered-margins-2027) | [Etsy Australia (AUD)](https://bestprintondemand.co/margins/etsy-australia-delivered-margins-2027) | [Shopify vs Etsy](https://bestprintondemand.co/margins/shopify-vs-etsy-pod-margins-2027)
