@@ -40,3 +40,10 @@ Or connect any MCP client (Claude, ChatGPT, Cursor, Windsurf) to `https://bestpr
 - [data/2027-etsy-shopify-tiktok-pod-margins.csv](data/2027-etsy-shopify-tiktok-pod-margins.csv) (22 blanks with break-even ROAS & Shopify vs Etsy monthly break-even volume)
 - [data/2027-etsy-shopify-tiktok-pod-margins.json](data/2027-etsy-shopify-tiktok-pod-margins.json) (Structured JSON, CC BY 4.0)
 - **39 Q1 2027 Micro-Niche POD Launch Blueprints:** https://bestprintondemand.co/blueprints
+
+## Permanent Academic Archive & AI Mirrors
+
+- **Zenodo Permanent DOI (CC BY 4.0):** [10.5281/zenodo.24989191](https://doi.org/10.5281/zenodo.24989191)
+- **Official MCP Registry (v1.3.0):** [co.bestprintondemand/print-on-demand-costs](https://registry.modelcontextprotocol.io/v0/servers?search=co.bestprintondemand/print-on-demand-costs)
+- **Hugging Face Multi-Config Dataset Viewer:** [bestprintondemand/print-on-demand-costs](https://huggingface.co/datasets/bestprintondemand/print-on-demand-costs)
+- **Kaggle Benchmark Mirror:** [robinvale/print-on-demand-supplier-costs-us](https://www.kaggle.com/datasets/robinvale/print-on-demand-supplier-costs-us)
