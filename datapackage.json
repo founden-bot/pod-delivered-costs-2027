@@ -1,0 +1,52 @@
+{
+  "name": "bestprintondemand-q1-2027-pod-costs-margins",
+  "title": "Q1 2027 Print-on-Demand Multi-Supplier Landed Costs & Etsy/Shopify/TikTok Margin Benchmark",
+  "description": "Live verified US landed production and first-item shipping costs across 17 print-on-demand suppliers (Printful, Printify, Gelato, Tapstitch, CustomCat, Teelaunch, Prodigi, Fourthwall, and more) covering 156 products and 335 supplier-SKU offers, plus Etsy, Shopify, and TikTok Shop net-profit benchmarks for Q1 2027 store launches.",
+  "version": "2026.12.12",
+  "homepage": "https://bestprintondemand.co/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BestPrintOnDemand Live JSON Dataset",
+      "path": "https://bestprintondemand.co/data.json"
+    },
+    {
+      "title": "BestPrintOnDemand Printful vs Printify Comparison",
+      "path": "https://bestprintondemand.co/compare/printful-vs-printify"
+    },
+    {
+      "title": "BestPrintOnDemand Tapstitch vs Printify vs Printful",
+      "path": "https://bestprintondemand.co/compare/tapstitch-vs-printify-vs-printful"
+    },
+    {
+      "title": "BestPrintOnDemand Free Public API & MCP Server",
+      "path": "https://bestprintondemand.co/data"
+    }
+  ],
+  "resources": [
+    {
+      "name": "print-on-demand-costs-q1-2027",
+      "path": "print-on-demand-costs-q1-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "flagship-product-margin-benchmarks-q1-2027",
+      "path": "flagship-product-margin-benchmarks-q1-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "print-on-demand-costs-q1-2027-json",
+      "path": "print-on-demand-costs-q1-2027.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
