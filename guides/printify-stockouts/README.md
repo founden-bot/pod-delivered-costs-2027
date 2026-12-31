@@ -10,7 +10,7 @@ For US orders with a single front direct-to-garment print, the stock check links
 
 [Download the checklist workflow](printify-holds.csv.workflow.json). Add **Execute Sub-workflow** in a separate branch after the step that reads your Printify orders. Set **Source** to **Define Below**, paste the downloaded JSON, choose **Run once with all items** and wait for completion. Open the `data` file in the output. This was tested with n8n 2.50.22.
 
-The CSV points to each hold by input, order and line position. Keep the corresponding input page open. It includes a reason to check other holds manually and a stock link only for supported items. It reports empty pages and missing details, skips closed lines and keeps the original orders untouched. Run again for a new snapshot. Restrict execution history since the incoming orders may contain customer data.
+Before classification, the workflow drops recipient fields and keeps only the order state, whether the destination is in the US and the line details needed for review. The CSV puts supported stockouts first, manual checks next and closed or empty results last. Each row points to its original input, order and line position. Keep the corresponding input page open. It includes a reason to check other holds manually and a stock link only for supported items. It reports empty pages and missing details, skips closed lines and keeps the original orders untouched. Run again for a new snapshot. Restrict execution history since the incoming orders may contain customer data.
 
 ## Add individual links to an existing alert
 
@@ -27,7 +27,7 @@ Read the latest order in your own workflow after a status change. Use a separate
 
 The code looks for the line-level combination `status = on-hold` and `status_details = out_of_stock`. It ignores canceled lines, discontinued items and unexplained holds. It needs the numeric `blueprint_id`, `print_provider_id`, `variant_id` and `quantity` from that line. If your connector leaves out fields, check the held item yourself. An empty list can mean the order details were incomplete.
 
-The code runs inside your workflow and makes no network requests. Only catalog IDs, quantity and the name of the workflow source appear in the check link. No order ID, artwork, customer name, street address or credentials go into it. If you have other printing, labeling, packaging or fulfillment requirements, review them with the buyer first.
+The code runs inside your workflow and makes no network requests. Each link contains only catalog IDs and quantity, plus source tags in the individual alert versions. No order ID, artwork, customer name, street address or credentials go into it. If you have other printing, labeling, packaging or fulfillment requirements, review them with the buyer first.
 
 ## Before ordering
 
