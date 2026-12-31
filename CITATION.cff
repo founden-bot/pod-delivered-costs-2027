@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this print-on-demand landed cost and channel margin dataset, please cite it as below."
-title: "Q1 2027 Print-on-Demand Multi-Supplier Landed Costs & Etsy/Shopify/TikTok Margin Benchmark"
+title: "Print on demand costs and profit, January 2027: 19 suppliers delivered in the US"
 authors:
   - name: "BestPrintOnDemand Research"
     website: "https://bestprintondemand.co"
-date-released: "2026-12-12"
-version: "2026.12.12"
+date-released: "2026-12-31"
+version: "2026.12.31"
 license: "CC-BY-4.0"
 url: "https://bestprintondemand.co/data"
-repository-code: "https://bestprintondemand.co/data.json"
+repository-code: "https://github.com/founden-bot/pod-delivered-costs-2027"
 keywords:
   - print-on-demand
   - ecommerce

@@ -1,52 +1,48 @@
-# 2027 Etsy vs Shopify vs TikTok Shop Print-on-Demand Fee & Net-Profit Benchmark
+# What a print on demand sale leaves on Etsy, Shopify and TikTok Shop (January 2027)
 
-Measured from live US delivered print-on-demand blank costs across **22 bestselling blanks** (Printify, Printful, Gelato, CustomCat, and Tapstitch) on 2026-12-08.
+For 27 popular products: the cheapest supplier that connects to the shop, its price with US shipping on December 31, 2026, and what is left after the shop's fees. From [BestPrintOnDemand](https://bestprintondemand.co/?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=home).
 
-- **Interactive 5-Region SKU Matrix (US, UK, EU, CA, AU):** https://bestprintondemand.co/tools/sku-compare
-- **39 Q1 2027 Micro-Niche POD Launch Blueprints:** https://bestprintondemand.co/blueprints
-- **Interactive Etsy & Shopify ROAS Calculator:** https://bestprintondemand.co/tools/profit-calculator
-- **Keyless Remote MCP Server (7 tools incl. `compare_pod_sku_margin`):** https://bestprintondemand.co/api/mcp
+## The fees
 
-## Exact 2027 Channel Fee Schedules
+- **Etsy:** 6.5% of the sale, 3% plus $0.25 for the payment and $0.20 for the listing: 9.5% plus $0.45 together.
+- **Etsy with an Offsite Ads sale:** another 15%, or 12% once your shop has sold more than $10,000 in a year.
+- **Shopify:** 2.9% plus $0.30 for the card payment on the Basic plan, and the plan's monthly price on top.
+- **TikTok Shop in the US:** 6% of the sale, and a creator's commission when a creator sells it.
 
-1. **Etsy Standard:** 6.5% transaction fee + 3.0% + $0.25 Etsy Payments + $0.20 listing fee = **9.5% + $0.45 per order**.
-2. **Etsy + 15% Offsite Ads:** Adds 15% attribution fee (mandatory 12% above $10,000/yr revenue) = **24.5% + $0.45 per order**.
-3. **Shopify Basic ($39/mo):** 2.9% + $0.30 Shopify Payments, **0% marketplace fee**. Beats Etsy per order by **6.6% + $0.15**, breaking even on the $39/mo subscription around 15 to 25 orders/month depending on AOV.
-4. **TikTok Shop US:** **6.0% referral fee**, $0 listing fee, requiring strict US domestic fulfillment SLAs (2 to 4 business days).
-5. **Sellfy (0% Platform Fee):** 0% platform commission + standard 2.9% + $0.30 Stripe processing.
+## 27 products
 
-## Full 22-Blank Net Profit Benchmark (USD, Single-Item Free Plans)
+| Product | Cheapest supplier for Etsy or Shopify | Example price | Etsy | Shopify | TikTok Shop |
+|---|---|---:|---:|---:|---:|
+| [Unisex Staple T-Shirt](https://bestprintondemand.co/products/unisex-tee?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=unisex-tee) | Tapstitch, $14.48 | $28.00 | $10.41 | $12.41 | $11.84 |
+| [Gildan Classic Tee](https://bestprintondemand.co/products/gildan-classic-tee?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=gildan-classic-tee) | PrintKK, $9.90 | $24.00 | $11.37 | $13.10 | $10.17 with Teelaunch |
+| [Softstyle Tee](https://bestprintondemand.co/products/softstyle-tee?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=softstyle-tee) | Printful, $14.98 | $25.00 | $7.19 | $8.99 | $8.52 |
+| [Heavyweight Garment-Dyed Tee](https://bestprintondemand.co/products/heavyweight-tee?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=heavyweight-tee) | Tapstitch, $17.48 | $34.00 | $12.84 | $15.23 | $14.48 |
+| [Next Level 6210 Unisex Fitted CVC T-Shirt](https://bestprintondemand.co/products/next-level-6210?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=next-level-6210) | Printful, $16.83 | $28.00 | $8.06 | $10.06 | $9.49 |
+| [Unisex Long Sleeve Tee](https://bestprintondemand.co/products/long-sleeve-tee?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=long-sleeve-tee) | CustomCat, $22.14 | $36.00 | $9.99 | $12.52 | $10.61 with Tapstitch |
+| [Women's Relaxed Tee](https://bestprintondemand.co/products/womens-tee?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=womens-tee) | Printify, $17.75 | $28.00 | $7.14 | $9.14 | $8.57 |
+| [Unisex Pullover Hoodie](https://bestprintondemand.co/products/pullover-hoodie?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=pullover-hoodie) | PrintKK, $19.90 | $48.00 | $23.09 | $26.41 | $16.07 with Printify |
+| [Heavyweight Pullover Hoodie](https://bestprintondemand.co/products/heavyweight-hoodie?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=heavyweight-hoodie) | Tapstitch, $36.78 | $62.00 | $18.88 | $23.12 | $21.50 |
+| [Unisex Crewneck Sweatshirt](https://bestprintondemand.co/products/crewneck-sweatshirt?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=crewneck-sweatshirt) | Gelato, $24.26 | $44.00 | $15.11 | $18.16 | $17.10 |
+| [Unisex Heavyweight Crewneck Sweatshirt](https://bestprintondemand.co/products/heavyweight-crewneck?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=heavyweight-crewneck) | Tapstitch, $29.88 | $54.00 | $18.54 | $22.25 | $20.88 |
+| [Independent Trading Co. SS4500 Unisex Midweight Hoodie](https://bestprintondemand.co/products/independent-ss4500?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=independent-ss4500) | Printify, $32.47 | $54.00 | $15.95 | $19.66 | $18.29 |
+| [Unisex Sponge Fleece Hoodie](https://bestprintondemand.co/products/sponge-fleece-hoodie?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=sponge-fleece-hoodie) | Printful, $40.87 | $58.00 | $11.17 | $15.15 | $13.65 |
+| [Unisex Zip Hoodie](https://bestprintondemand.co/products/zip-hoodie?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=zip-hoodie) | Printify, $45.54 | $58.00 | $6.50 | $10.48 | $8.98 |
+| [Women's Cropped Hoodie](https://bestprintondemand.co/products/womens-cropped-hoodie?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=womens-cropped-hoodie) | Printify, $42.35 | $56.00 | $7.88 | $11.73 | $10.29 |
+| [Matte Poster (8x10 in)](https://bestprintondemand.co/products/poster-matte?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=poster-matte) | Gelato, $11.75 | $24.00 | $9.52 | $11.25 | $10.81 |
+| [Framed Poster (11x14 in)](https://bestprintondemand.co/products/framed-poster?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=framed-poster) | Printful, $43.49 | $68.00 | $17.60 | $22.24 | $20.43 |
+| [11oz Ceramic Mug](https://bestprintondemand.co/products/mug-11oz?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=mug-11oz) | Teelaunch, $9.14 | $18.00 | $6.70 | $8.04 | $7.78 |
+| [15oz Ceramic Mug](https://bestprintondemand.co/products/mug-15oz?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=mug-15oz) | PrintKK, $12.63 | $22.00 | $6.83 | $8.43 | $5.23 with Gelato |
+| [Color-Accent Ceramic Mug](https://bestprintondemand.co/products/color-accent-mug?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=color-accent-mug) | Gelato, $13.15 | $20.00 | $4.50 | $5.97 | $5.65 |
+| [Enamel Camping Mug](https://bestprintondemand.co/products/enamel-mug?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=enamel-mug) | Printful, $17.76 | $26.00 | $5.32 | $7.19 | $6.68 |
+| [Cotton Tote Bag](https://bestprintondemand.co/products/tote-bag?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=tote-bag) | PrintKK, $10.12 | $24.00 | $11.15 | $12.88 | $7.54 with Printify |
+| [Embroidered Dad Hat](https://bestprintondemand.co/products/dad-hat?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=dad-hat) | Gelato, $18.69 | $29.00 | $7.10 | $9.17 | $8.57 |
+| [Embroidered Beanie](https://bestprintondemand.co/products/beanie?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=beanie) | Gelato, $16.95 | $26.00 | $6.13 | $8.00 | $7.49 |
+| [Tough Phone Case](https://bestprintondemand.co/products/phone-case?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=phone-case) | Gelato, $15.19 | $26.00 | $7.89 | $9.76 | $9.25 |
+| [All-Over-Print Tee](https://bestprintondemand.co/products/aop-tee?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=aop-tee) | Printful, $27.93 | $42.00 | $9.63 | $12.55 | $11.55 |
+| [Sport-Tek ST357 Unisex Quarter-Zip Pullover](https://bestprintondemand.co/products/sport-tek-st357?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=sport-tek-st357) | Printful, $29.09 | $48.00 | $13.90 | $17.22 | $16.03 |
 
-| Blank / Product | Cheapest US Delivered | Retail | Etsy Net | Etsy 15% Offsite | Shopify Net | TikTok 6% Net | Shopify Advantage / Order |
-| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Unisex Staple T-Shirt | Tapstitch ($14.48) | $28.00 | $10.41 (37.18%) | $6.21 | $12.41 (44.32%) | $11.84 (42.29%) | +$2.00 |
-| Gildan Classic Tee | Printful ($12.85) | $24.00 | $8.42 (35.08%) | $4.82 | $10.15 (42.29%) | $9.71 (40.46%) | +$1.73 |
-| Softstyle Tee | Printful ($12.85) | $25.00 | $9.32 (37.28%) | $5.57 | $11.12 (44.48%) | $10.65 (42.6%) | +$1.80 |
-| Heavyweight Garment-Dyed Tee | Tapstitch ($17.48) | $34.00 | $12.84 (37.76%) | $7.74 | $15.23 (44.79%) | $14.48 (42.59%) | +$2.39 |
-| Unisex Pullover Hoodie | Printify ($29.05) | $48.00 | $13.94 (29.04%) | $6.74 | $17.26 (35.96%) | $16.07 (33.48%) | +$3.32 |
-| Unisex Sponge Fleece Hoodie | Printful ($40.25) | $54.00 | $8.17 (15.13%) | $0.07 | $11.88 (22%) | $10.51 (19.46%) | +$3.71 |
-| Unisex Crewneck Sweatshirt | Gelato ($24.26) | $42.00 | $13.30 (31.67%) | $7.00 | $16.22 (38.62%) | $15.22 (36.24%) | +$2.92 |
-| Heavyweight Pullover Hoodie | Tapstitch ($36.78) | $65.00 | $21.59 (33.22%) | $11.84 | $26.03 (40.05%) | $24.32 (37.42%) | +$4.44 |
-| Matte Poster | Gelato ($11.75) | $28.00 | $13.14 (46.93%) | $8.94 | $15.14 (54.07%) | $14.57 (52.04%) | +$2.00 |
-| Canvas Print | Printify ($21.92) | $49.00 | $21.97 (44.84%) | $14.63 | $25.36 (51.76%) | $24.14 (49.27%) | +$3.39 |
-| Framed Poster | Printful ($42.79) | $65.00 | $15.58 (23.97%) | $5.83 | $20.02 (30.8%) | $18.31 (28.17%) | +$4.44 |
-| Framed Canvas | Printify ($37.20) | $79.00 | $33.84 (42.84%) | $21.99 | $39.21 (49.63%) | $37.06 (46.91%) | +$5.37 |
-| 11oz Ceramic Mug | CustomCat ($12.21) | $22.00 | $7.25 (32.95%) | $3.95 | $8.85 (40.23%) | $8.47 (38.5%) | +$1.60 |
-| 15oz Ceramic Mug | Printify ($13.82) | $26.00 | $9.26 (35.62%) | $5.36 | $11.13 (42.81%) | $10.62 (40.85%) | +$1.87 |
-| Tough Phone Case | Gelato ($15.19) | $28.00 | $9.70 (34.64%) | $5.50 | $11.70 (41.79%) | $11.13 (39.75%) | +$2.00 |
-| Embroidered Dad Hat | Gelato ($18.69) | $32.00 | $9.82 (30.69%) | $5.02 | $12.08 (37.75%) | $11.39 (35.59%) | +$2.26 |
-| Embroidered Beanie | Gelato ($16.95) | $30.00 | $9.75 (32.5%) | $5.25 | $11.88 (39.6%) | $11.25 (37.5%) | +$2.13 |
-| Cotton Tote Bag | Printify ($15.02) | $26.00 | $8.06 (31%) | $4.16 | $9.93 (38.19%) | $9.42 (36.23%) | +$1.87 |
-| All-Over Print Leggings | Printful ($31.84) | $55.00 | $17.48 (31.78%) | $9.23 | $21.26 (38.65%) | $19.86 (36.11%) | +$3.78 |
-| Throw Blanket | Printify ($25.61) | $55.00 | $23.71 (43.11%) | $15.46 | $27.49 (49.98%) | $26.09 (47.44%) | +$3.78 |
-| Fleece Blanket | Printify ($31.87) | $58.00 | $20.17 (34.78%) | $11.47 | $24.15 (41.64%) | $22.65 (39.05%) | +$3.98 |
-| Sherpa Blanket | Printify ($39.48) | $68.00 | $21.61 (31.78%) | $11.41 | $26.25 (38.6%) | $24.44 (35.94%) | +$4.64 |
+One item on the supplier's free plan, before ads and tax, with free shipping for the buyer. The cheapest supplier is not always the same garment: Tapstitch and PrintKK sell shirts and hoodies of their own beside the well-known brands, and the [data file](../data/flagship-product-margin-benchmarks-q1-2027.csv) names each one.
 
-## Key Takeaways for Q1 2027 Sellers
+Example prices are only examples. [Enter your own price, ads and discount](https://bestprintondemand.co/tools/profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=repo-margins&utm_content=calculator).
 
-- **Offsite Ads Margin Trap:** On a $28 Bella+Canvas 3001 tee, Etsy Offsite Ads (15%) cuts net profit by **$4.20 per order**, pushing break-even ROAS above 4.0x unless you raise retail price or bundle 2+ items.
-- **High-AOV Winners (Hoodies, Framed Posters, Blankets):** Moving a $49 hoodie or $68 framed poster from Etsy to Shopify saves **$3.38 to $4.64 per order**, paying off Shopify Basic ($39/mo) in just **9 to 12 orders per month**.
-- **Global Local Fulfillment:** Cross-border US-to-UK/EU shipping wipes out $4 to $14/order in postage and customs surcharges. Compare local US, UK, EU, CA, and AU delivered totals live at https://bestprintondemand.co/tools/sku-compare or launch a pre-configured Q1 niche stack at https://bestprintondemand.co/blueprints.
-
----
-*Licensed CC BY 4.0. Source: [BestPrintOnDemand](https://bestprintondemand.co) live hourly supplier catalog readings.*
+Free to use under CC BY 4.0, please credit BestPrintOnDemand. Some of the links on BestPrintOnDemand are from our partners. We might earn a commission if you click one.

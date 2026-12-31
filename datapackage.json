@@ -1,8 +1,8 @@
 {
   "name": "bestprintondemand-q1-2027-pod-costs-margins",
-  "title": "Q1 2027 Print-on-Demand Multi-Supplier Landed Costs & Etsy/Shopify/TikTok Margin Benchmark",
-  "description": "Live verified US landed production and first-item shipping costs across 17 print-on-demand suppliers (Printful, Printify, Gelato, Tapstitch, CustomCat, Teelaunch, Prodigi, Fourthwall, and more) covering 156 products and 335 supplier-SKU offers, plus Etsy, Shopify, and TikTok Shop net-profit benchmarks for Q1 2027 store launches.",
-  "version": "2026.12.12",
+  "title": "Print on demand costs and profit, January 2027: 19 suppliers delivered in the US, with Etsy, Shopify and TikTok Shop margins",
+  "description": "What 19 print on demand suppliers charge for 285 products, printed and delivered in the US (672 offers, each with its date and source), read on December 31, 2026, and what a sale leaves on Etsy, Shopify and TikTok Shop.",
+  "version": "2026.12.31",
   "homepage": "https://bestprintondemand.co/data",
   "licenses": [
     {
@@ -32,21 +32,15 @@
   "resources": [
     {
       "name": "print-on-demand-costs-q1-2027",
-      "path": "print-on-demand-costs-q1-2027.csv",
+      "path": "data/print-on-demand-costs-q1-2027.csv",
       "format": "csv",
       "mediatype": "text/csv"
     },
     {
       "name": "flagship-product-margin-benchmarks-q1-2027",
-      "path": "flagship-product-margin-benchmarks-q1-2027.csv",
+      "path": "data/flagship-product-margin-benchmarks-q1-2027.csv",
       "format": "csv",
       "mediatype": "text/csv"
-    },
-    {
-      "name": "print-on-demand-costs-q1-2027-json",
-      "path": "print-on-demand-costs-q1-2027.json",
-      "format": "json",
-      "mediatype": "application/json"
     }
   ]
 }
