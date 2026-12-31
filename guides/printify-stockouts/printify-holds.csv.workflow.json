@@ -1,0 +1,90 @@
+{
+  "name": "Review held Printify orders and export a private stockout checklist",
+  "nodes": [
+    {
+      "name": "Receive Printify orders",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.3,
+      "parameters": {
+        "inputSource": "passthrough"
+      },
+      "position": [
+        20,
+        160
+      ]
+    },
+    {
+      "name": "Separate stockouts from other holds",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// BestPrintOnDemand | Runs inside your workflow. No network requests.\nconst models = [12,706,77,49,6,145];\nconst printers = [29,39,61,217,3,52,103,50,499];\nconst page = \"https://bestprintondemand.co/printify-out-of-stock\";\nfunction held(country, status, lines) {\n  if (country !== \"US\" || [\"canceled\", \"cancelled\", \"fulfilled\", \"shipped\"].includes(status)) return [];\n  if (!Array.isArray(lines)) return [];\n  return lines.flatMap((line, index) => {\n    if (line?.status !== \"on-hold\" || line.status_details !== \"out_of_stock\") return [];\n    const {blueprint_id:b, print_provider_id:p, variant_id:v, quantity:q} = line;\n    if (!models.includes(b) || !printers.includes(p) ||\n        !Number.isInteger(v) || v < 1 || v > 99999999 ||\n        !Number.isInteger(q) || q < 1 || q > 10) return [];\n    const url = page + \"?blueprint=\" + b + \"&printer=\" + p + \"&variant=\" + v + \"&qty=\" + q\n      + \"&utm_source=n8n&utm_medium=workflow&utm_campaign=stockout\";\n    return [{lineNumber:index + 1, url}];\n  });\n}\n\nconst garments = {\"6\":\"Gildan 5000\",\"12\":\"Bella+Canvas 3001\",\"49\":\"Gildan 18000\",\"77\":\"Gildan 18500\",\"145\":\"Gildan 64000\",\"706\":\"Comfort Colors 1717\"};\nconst providers = {\"3\":\"Marco Fine Arts\",\"29\":\"Monster Digital\",\"39\":\"SwiftPOD\",\"50\":\"Underground Threads\",\"52\":\"Stakes Manufacturing\",\"61\":\"Dimona Tee\",\"103\":\"Stacked Commerce\",\"217\":\"Fulfill Engine\",\"499\":\"T-Formation\"};\nconst results=[];\nfor (const [i,{json}] of $input.all().entries()) {\n  const page = Array.isArray(json?.data) ? json.data : [json];\n  const add = (order, line, action, item, url) => {\n    const number = n => Number.isInteger(n) && n > 0 && n <= 99999999 ? n : \"\";\n    results.push({json:{\n      Input:i+1, OrderOnPage:order, Line:line, Action:action,\n      Model:garments[number(item?.blueprint_id)] || \"\",\n      Printer:providers[number(item?.print_provider_id)] || \"\",\n      Variant:number(item?.variant_id), Quantity:number(item?.quantity),\n      CheckLink:url || \"\"\n    },pairedItem:{item:i}});\n  };\n  if (page.length===0) add(\"\",\"\",\"No orders on this page\");\n  for (const [j,order] of page.entries()) {\n    const k=j+1, lines=order?.line_items;\n    const review = (message) => add(k,\"\",message);\n    if ([\"canceled\",\"cancelled\",\"fulfilled\",\"shipped\"].includes(order?.status)) {\n      review(\"Closed order. Do not reorder\");\n      continue;\n    }\n    if (!Array.isArray(lines) || !lines.length) {\n      review(\"Check the original order. Missing line items\");\n      continue;\n    }\n    const country=order.address_to?.country;\n    const checks=held(country,order.status,lines);\n    const before=results.length;\n    for (const [n,line] of lines.entries()) {\n      if (!line?.status) { add(k,n+1,\"Check the original line. Missing status\",line); continue; }\n      if (line.status!==\"on-hold\") continue;\n      const link=checks.find(check=>check.lineNumber===n+1)?.url;\n      let action;\n      if (line.status_details===\"discontinued\") action=\"Discontinued. Agree on any change with the buyer first\";\n      else if (line.status_details!==\"out_of_stock\") action=\"Other or unknown hold. Inspect in Printify\";\n      else if (country!==\"US\") action=\"Check destination and local stock manually\";\n      else if (!link) action=\"Stockout. Check model, printer, variant and quantity manually\";\n      else action=\"Stockout. Verify the held item and check exact stock and delivery\";\n      add(k,n+1,action,line,link);\n    }\n    if (results.length===before) review(\"No held lines reported\");\n  }\n}\nreturn results;"
+      },
+      "position": [
+        300,
+        160
+      ]
+    },
+    {
+      "name": "Export the private checklist",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.2,
+      "parameters": {
+        "operation": "csv",
+        "binaryPropertyName": "data",
+        "options": {
+          "headerRow": true,
+          "fileName": "printify-holds.csv"
+        }
+      },
+      "position": [
+        580,
+        160
+      ]
+    },
+    {
+      "name": "Set up the stockout check",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "parameters": {
+        "content": "### How it works\nTurn the Printify orders your shop already reads into a CSV for reviewing holds. Each row points to its input, order and line by position, starting at one. Only US lines explicitly held for stock, with supported catalog IDs and quantities from 1 to 10, get a check link. Other holds get review instructions. The file omits names, addresses, order IDs and artwork.\n\n### Setup\nIn a separate branch after your Printify order read, add Execute Sub-workflow. Set Source to Define Below, paste this workflow’s JSON, pass all items at once and wait for completion. Pass the original order objects or pages with a data array. Preserve line_items, status and address_to.country. Your parent workflow needs Printify order read access. This workflow needs no credentials.\n\nDownload the data file in the last node or use it in your parent workflow. Each run creates a fresh report. Inspect Printify for missing details. Limit execution history because input orders can contain personal data.\n\n### Customization\nUse the rows before conversion for your team's private alerts. Opening a BestPrintOnDemand link sends only catalog IDs, quantity and the workflow source to the stock checker. Verify the buyer's exact item and deadline. Confirm the original item is stopped before paying a second printer.",
+        "width": 560,
+        "height": 730,
+        "color": 1
+      },
+      "position": [
+        -660,
+        -80
+      ]
+    }
+  ],
+  "connections": {
+    "Receive Printify orders": {
+      "main": [
+        [
+          {
+            "node": "Separate stockouts from other holds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Separate stockouts from other holds": {
+      "main": [
+        [
+          {
+            "node": "Export the private checklist",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
