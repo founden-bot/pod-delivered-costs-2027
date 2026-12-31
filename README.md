@@ -21,6 +21,10 @@ Most print-on-demand comparisons quote base garment prices without first-item US
 - **Cotton Tote Bag** ([product breakdown](https://bestprintondemand.co/products/tote-bag)): Printify **$15.02** vs Printful **$15.27** vs Gelato **$15.42**.
 - **Channel fee impact (Etsy vs Shopify vs TikTok Shop):** On a $48 pullover hoodie, baseline Etsy fees (~9.5% + $0.45 = $5.01) versus Shopify Payments (2.9% + $0.30 = $1.69) leave **$3.32 more net profit per order on Shopify** before paid plans or Etsy offsite ads.
 
+## When a sold shirt goes out of stock
+
+[Look up current Printify shortages in Google Colab](https://colab.research.google.com/github/founden-bot/pod-delivered-costs-2027/blob/main/guides/printify-stockouts/printify-stockouts.ipynb) or [connect your Make or n8n order alerts](guides/printify-stockouts). Check the exact color, size, finished front print and promised delivery day before ordering elsewhere.
+
 ## Files Included
 
 1. `print-on-demand-costs-q1-2027.csv`: All 335 verified supplier-SKU landed-cost offers with base price, shipping, landed USD, paid-plan base price, confidence tier, observation timestamp, and source URLs.

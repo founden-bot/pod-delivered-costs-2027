@@ -1,0 +1,19 @@
+// BestPrintOnDemand | Runs inside your workflow. No network requests.
+const models = [12,706,77,49,6,145];
+const printers = [29,39,61,217,3,52,103,50,499];
+const page = "https://bestprintondemand.co/printify-out-of-stock";
+function held(country, status, lines) {
+  if (country !== "US" || ["canceled", "cancelled", "fulfilled", "shipped"].includes(status)) return [];
+  if (!Array.isArray(lines)) return [];
+  return lines.flatMap((line, index) => {
+    if (line?.status !== "on-hold" || line.status_details !== "out_of_stock") return [];
+    const {blueprint_id:b, print_provider_id:p, variant_id:v, quantity:q} = line;
+    if (!models.includes(b) || !printers.includes(p) ||
+        !Number.isInteger(v) || v < 1 || v > 99999999 ||
+        !Number.isInteger(q) || q < 1 || q > 10) return [];
+    const url = page + "?blueprint=" + b + "&printer=" + p + "&variant=" + v + "&qty=" + q
+      + "&utm_source=make&utm_medium=workflow&utm_campaign=stockout";
+    return [{lineNumber:index + 1, url}];
+  });
+}
+return {checks:held(input.country, input.status, input.lines)};

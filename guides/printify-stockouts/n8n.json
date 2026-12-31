@@ -1,0 +1,25 @@
+{
+  "name": "Check Printify stockouts on held US orders",
+  "active": false,
+  "nodes": [
+    {
+      "name": "Check held Printify lines",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        300,
+        240
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// BestPrintOnDemand | Runs inside your workflow. No network requests.\nconst models = [12,706,77,49,6,145];\nconst printers = [29,39,61,217,3,52,103,50,499];\nconst page = \"https://bestprintondemand.co/printify-out-of-stock\";\nfunction held(country, status, lines) {\n  if (country !== \"US\" || [\"canceled\", \"cancelled\", \"fulfilled\", \"shipped\"].includes(status)) return [];\n  if (!Array.isArray(lines)) return [];\n  return lines.flatMap((line, index) => {\n    if (line?.status !== \"on-hold\" || line.status_details !== \"out_of_stock\") return [];\n    const {blueprint_id:b, print_provider_id:p, variant_id:v, quantity:q} = line;\n    if (!models.includes(b) || !printers.includes(p) ||\n        !Number.isInteger(v) || v < 1 || v > 99999999 ||\n        !Number.isInteger(q) || q < 1 || q > 10) return [];\n    const url = page + \"?blueprint=\" + b + \"&printer=\" + p + \"&variant=\" + v + \"&qty=\" + q\n      + \"&utm_source=n8n&utm_medium=workflow&utm_campaign=stockout\";\n    return [{lineNumber:index + 1, url}];\n  });\n}\nreturn $input.all().flatMap(({json}, i) => {\n  const orders = Array.isArray(json.data) ? json.data : [json];\n  return orders.flatMap((order, j) =>\n    held(order?.address_to?.country, order?.status, order?.line_items).map(check => ({\n      json:{orderNumberOnPage:j + 1, ...check}, pairedItem:{item:i}\n    })));\n});\n"
+      },
+      "notes": "Connect a fresh Printify order or page of orders here. Only supported US lines explicitly held for stock return a link.",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {},
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
