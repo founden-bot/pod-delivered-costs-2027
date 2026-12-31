@@ -20,7 +20,7 @@ What each supplier charges for the same product, printed and delivered in the US
 
 One item on each supplier's free plan, before tax. Each product name opens its live page with every supplier, size and shop.
 
-- **Printful or Printify?** Printful is cheaper on 96 of the 174 products both sell, Printify on 77, and one is a tie. The typical gap is $2.14. [Compare them](https://bestprintondemand.co/compare/printful-vs-printify?utm_source=github&utm_medium=readme&utm_campaign=repo-prices&utm_content=printful-vs-printify).
+- **Printful or Printify?** Printful is cheaper on 96 of the 174 products both sell, Printify on 77, and one is a tie. The typical gap is $2.14. [Compare them](https://bestprintondemand.co/blog/printful-vs-printify?utm_source=github&utm_medium=readme&utm_campaign=repo-prices&utm_content=printful-vs-printify).
 - **Gelato or Printful?** Gelato is cheaper on 25 of 48, Printful on 23. The typical gap is $1.71. [Compare them](https://bestprintondemand.co/compare/printful-vs-gelato?utm_source=github&utm_medium=readme&utm_campaign=repo-prices&utm_content=printful-vs-gelato).
 - **Gelato or Printify?** Gelato is cheaper on 28 of 49, Printify on 20, and one is a tie. The typical gap is $2.27. [Compare them](https://bestprintondemand.co/compare/printify-vs-gelato?utm_source=github&utm_medium=readme&utm_campaign=repo-prices&utm_content=printify-vs-gelato).
 
