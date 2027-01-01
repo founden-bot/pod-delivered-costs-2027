@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Screen Printing vs Print on Demand Cost Calculator (2027)</title>
+  <meta name="description" content="Compare verified 2027 US screen printing quotes ($8.50 at 12 shirts, $6.50 at 100, free US shipping) against Printful, PrintKK, Gelato, and CustomCat print-on-demand prices." />
+  <style>
+    :root { --bg:#fff; --card:#fff; --muted:#f5f5f4; --border:#e5e5e5; --fg:#171717; --sub:#525252; --accent:#171717; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); line-height:1.55; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 18px 56px; }
+    h1 { font-size:1.75rem; line-height:1.2; margin:0 0 8px; letter-spacing:-0.02em; }
+    h2 { font-size:1.15rem; margin:28px 0 10px; }
+    p { margin:0 0 12px; color:var(--sub); }
+    .kicker { font-size:0.78rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--sub); margin-bottom:6px; }
+    .card { border:1px solid var(--border); border-radius:12px; padding:18px; background:var(--card); margin-top:16px; }
+    .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    button.pill { min-height:40px; padding:8px 14px; border-radius:8px; border:1px solid var(--border); background:#fff; color:var(--fg); font-size:0.9rem; cursor:pointer; }
+    button.pill.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-top:14px; }
+    label { display:block; font-size:0.8rem; color:var(--sub); }
+    input, select { width:100%; height:40px; margin-top:4px; padding:0 10px; border:1px solid var(--border); border-radius:8px; font-size:0.95rem; }
+    table { width:100%; border-collapse:collapse; margin-top:14px; font-size:0.92rem; }
+    th, td { padding:9px 10px; border-top:1px solid var(--border); text-align:left; }
+    th.num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+    thead tr { background:var(--muted); color:var(--sub); font-size:0.8rem; }
+    tr.win { background:#f5f5f4; font-weight:600; }
+    .cta { display:inline-flex; align-items:center; min-height:42px; padding:8px 16px; border-radius:8px; background:var(--accent); color:#fff; text-decoration:none; font-size:0.9rem; font-weight:500; }
+    .cta.sec { background:#fff; color:var(--fg); border:1px solid var(--border); }
+    .summary { background:var(--muted); border-radius:10px; padding:14px 16px; margin-top:14px; }
+    .note { font-size:0.8rem; color:var(--sub); margin-top:10px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="kicker">2027 US Apparel Pricing Benchmark · Checked Jan 1, 2027</div>
+    <h1>Screen Printing vs Print on Demand Cost Calculator</h1>
+    <p>Compare verified Gildan 5000 custom screen printing quotes (Vivid Customs Design Studio, free US standard shipping, no minimum) against live Printful, PrintKK, Gelato, and CustomCat print-on-demand prices.</p>
+
+    <section class="card">
+      <div class="row" style="justify-content:space-between;">
+        <div class="row" id="qtyBtns"></div>
+        <div class="row" id="delBtns"></div>
+      </div>
+      <div class="summary" id="winnerBox"></div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Provider</th><th>Method</th><th class="num">Each</th><th class="num">Total</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="note" id="mailNote"></p>
+      <div class="row" style="margin-top:14px;">
+        <a class="cta" href="https://bestprintondemand.co/screen-printing-vs-print-on-demand?utm_source=github-pages&utm_medium=tool&utm_campaign=screen-printing-vs-pod" target="_blank" rel="noopener">Open full live calculator on BestPrintOnDemand</a>
+        <a class="cta sec" href="https://bestprintondemand.co/downloads/screen-printing-vs-pod-calculator.xlsx" target="_blank" rel="noopener">Download .xlsx break-even sheet</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0;">Local Screen Printer Quote Break-Even Checker</h2>
+      <div class="grid">
+        <label>Quantity (shirts)<input id="q" type="number" min="1" max="2000" value="50"></label>
+        <label>Ink colors (screens)<input id="c" type="number" min="1" max="8" value="2"></label>
+        <label>Setup fee / color ($)<input id="s" type="number" min="0" max="100" value="25"></label>
+        <label>Shop quote / shirt ($)<input id="u" type="number" min="0" max="100" step="0.25" value="6.50"></label>
+        <label>Box shipping ($)<input id="b" type="number" min="0" max="500" value="0"></label>
+      </div>
+      <div class="summary" id="localOut"></div>
+    </section>
+
+    <p class="note" style="margin-top:20px;">
+      Data source: <a href="https://bestprintondemand.co/screen-printing-vs-print-on-demand?utm_source=github-pages&utm_medium=tool&utm_campaign=screen-printing-vs-pod">BestPrintOnDemand Screen Printing vs POD Calculator</a> ·
+      <a href="https://bestprintondemand.co/bulk-print-on-demand?utm_source=github-pages&utm_medium=tool&utm_campaign=screen-printing-vs-pod">Bulk POD Prices (25 to 500)</a> ·
+      <a href="https://bestprintondemand.co/club-merch-run?utm_source=github-pages&utm_medium=tool&utm_campaign=screen-printing-vs-pod">Club Merch Run Planner</a>
+    </p>
+  </main>
+  <script>
+    const QTYS = [1, 12, 25, 100, 250, 500];
+    const REMAIL = 8.24;
+    const DATA = {
+      "Vivid Customs": { method: "Screen printing / custom bulk (free US ship)", one: {1:19.70, 12:8.50, 25:8.05, 100:6.50, 250:6.32, 500:6.13}, single: null },
+      "Printful":      { method: "Print on demand (auto bulk from 25)",         one: {1:14.79, 12:11.01, 25:9.85, 100:7.91, 250:7.41, 500:7.21}, single: 14.79 },
+      "PrintKK":       { method: "Print on demand (US-made, free US ship)",       one: {1:9.90,  12:9.90,  25:9.90, 100:9.90, 250:9.90, 500:9.90}, single: 9.90 },
+      "Gelato":        { method: "Print on demand (DTG)",                         one: {1:14.98, 12:10.99, 25:10.76,100:10.62,250:10.60,500:10.59}, single: 14.98 },
+      "CustomCat":     { method: "Print on demand (Lite plan)",                   one: {1:14.97, 12:11.44, 25:11.24,100:11.12,250:11.10,500:11.09}, single: 14.97 }
+    };
+    let qty = 25, delivery = "one";
+    const fmt = n => "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    function render() {
+      document.getElementById("qtyBtns").innerHTML = QTYS.map(n =>
+        '<button class="pill '+(n===qty?'active':'')+'" onclick="qty='+n+';render()">'+n+'</button>'
+      ).join("");
+      document.getElementById("delBtns").innerHTML =
+        '<button class="pill '+(delivery==='one'?'active':'')+'" onclick="delivery=\'one\';render()">One US address</button>' +
+        '<button class="pill '+(delivery==='mail'?'active':'')+'" onclick="delivery=\'mail\';render()">Mailed individually</button>';
+      const list = Object.entries(DATA).map(([name, d]) => {
+        const each = delivery === "one" ? d.one[qty] : (d.single != null ? d.single : d.one[qty] + REMAIL);
+        return { name, method: d.method, each, total: Math.round(each * qty * 100) / 100 };
+      }).sort((a,b) => a.total - b.total);
+      const w = list[0];
+      document.getElementById("winnerBox").innerHTML =
+        '<strong>Lowest total ('+qty+' shirts, '+(delivery==='one'?'one address':'mailed to each buyer')+'):</strong> ' +
+        w.name + ' at <strong>'+fmt(w.each)+'/shirt</strong> ('+fmt(w.total)+' total delivered).';
+      document.getElementById("rows").innerHTML = list.map((r, i) =>
+        '<tr class="'+(i===0?'win':'')+'"><td>'+r.name+'</td><td>'+r.method+'</td><td class="num">'+fmt(r.each)+'</td><td class="num">'+fmt(r.total)+'</td></tr>'
+      ).join("");
+      document.getElementById("mailNote").textContent = delivery === "mail"
+        ? "Individual home delivery adds $8.24/shirt USPS Ground Advantage online postage (601 to 1,000 miles) when you re-mail a bulk box yourself."
+        : "Delivered to one US address before sales tax. Gildan 5000 1-color front quotes read Jan 1, 2027.";
+    }
+    function renderLocal() {
+      const q = Math.max(1, +document.getElementById("q").value || 1);
+      const c = Math.max(1, +document.getElementById("c").value || 1);
+      const s = Math.max(0, +document.getElementById("s").value || 0);
+      const u = Math.max(0, +document.getElementById("u").value || 0);
+      const b = Math.max(0, +document.getElementById("b").value || 0);
+      const setup = c * s;
+      const spTotal = setup + b + q * u;
+      const podUnit = q >= 500 ? 7.21 : q >= 250 ? 7.41 : q >= 100 ? 7.91 : q >= 25 ? 9.85 : 9.90;
+      const podTotal = q * podUnit;
+      let be = null;
+      for (let n = 1; n <= 1000; n++) {
+        const pu = n >= 500 ? 7.21 : n >= 250 ? 7.41 : n >= 100 ? 7.91 : n >= 25 ? 9.85 : 9.90;
+        if (setup + b + n * u < n * pu) { be = n; break; }
+      }
+      document.getElementById("localOut").innerHTML =
+        '<strong>Your screen-print quote:</strong> '+fmt(spTotal/q)+'/shirt ('+fmt(spTotal)+' total incl. '+fmt(setup)+' setup) vs cheapest POD at '+fmt(podUnit)+'/shirt ('+fmt(podTotal)+' total). ' +
+        '<strong>Break-even:</strong> ' + (be ? be + ' shirts.' : 'POD remains cheaper up to 1,000 shirts.');
+    }
+    ["q","c","s","u","b"].forEach(id => document.getElementById(id).addEventListener("input", renderLocal));
+    render();
+    renderLocal();
+  </script>
+</body>
+</html>
