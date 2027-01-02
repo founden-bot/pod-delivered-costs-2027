@@ -58,3 +58,14 @@ The two files above were read on December 31, 2026. A few smaller suppliers were
 The live prices are also a free MCP server with no key: `https://bestprintondemand.co/mcp`. [How to connect it and what to ask](https://bestprintondemand.co/data?utm_source=github&utm_medium=readme&utm_campaign=repo-mcp&utm_content=mcp).
 
 Free to use under CC BY 4.0, please credit [BestPrintOnDemand](https://bestprintondemand.co/data?utm_source=github&utm_medium=readme&utm_campaign=repo-prices&utm_content=credit). Some of the links on BestPrintOnDemand are from our partners. We might earn a commission if you click one.
+
+
+## January 2, 2027 US, UK & EU Fulfillment Margins & Shipping Times
+
+Compare live **US (USD), UK (GBP, local Inkthreadable Blackburn, £0 duty), and EU (EUR, local EU hubs avoiding €5 non-EU fees)** net profit margins on Etsy and Shopify plus stated business-day fulfillment speeds:
+
+- **Interactive US/UK/EU Calculator:** [Q1 2027 Profit Margin & Fulfillment-Speed Calculator](https://bestprintondemand.co/q1-print-on-demand-calculator?utm_source=github&utm_medium=pod-costs-readme&utm_campaign=q1-2027-offgoogle-dist)
+- **Standalone US/UK/EU Table (GitHub Pages):** [2027 US, UK & EU POD Margins & Shipping Speeds](https://founden-bot.github.io/print-on-demand-benchmark-2027/us-uk-eu-pod-margins-shipping-2027.html)
+- **Screen Printing vs POD (12+ Shirts):** [Break-Even Calculator (Vivid Customs $8.50 at 12, $8.05 at 25, $6.50 at 100)](https://bestprintondemand.co/screen-printing-vs-print-on-demand?utm_source=github&utm_medium=pod-costs-readme&utm_campaign=q1-2027-offgoogle-dist)
+- **Club & Team Merch Runs:** [Mixed-Size S-3XL Club Merch Run Planner](https://bestprintondemand.co/club-merch-run?utm_source=github&utm_medium=pod-costs-readme&utm_campaign=q1-2027-offgoogle-dist)
+- **Citable Open-Data Mirrors (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25885260](https://zenodo.org/records/25885260) · [Kaggle Dataset](https://www.kaggle.com/datasets/robinvale/2027-us-uk-eu-pod-margins-shipping) · [Canonical Benchmark & REST/MCP API](https://bestprintondemand.co/print-on-demand-benchmark-2027?utm_source=github&utm_medium=pod-costs-readme&utm_campaign=q1-2027-offgoogle-dist)
